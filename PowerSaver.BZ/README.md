@@ -41,3 +41,7 @@ dotnet build PowerSaver.BZ\PowerSaver.BZ.csproj -c Release
 ```
 
 The project copies `PowerSaver.BZ.dll` to the BZ BepInEx plugin folder after a successful build.
+
+## Getting help
+
+Ask in [ZeroNexus Discord](https://discord.gg/P82Rt5xS6e) and include your game and mod versions.

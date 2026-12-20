@@ -46,3 +46,7 @@ Custom colors are stored in `BepInEx/config/com.zerotheabsolute.beaconcolorpicke
 - Subnautica (Steam, current build as of Feb 2026)
 - BepInEx 5.4.x
 - Should not conflict with other mods unless they also patch `uGUI_Pings.OnColor`, `uGUI_Pings.OnAdd`, `uGUI_PingEntry.SetColor`, or `uGUI_PingEntry.Initialize`
+
+## Getting help
+
+Ask in [ZeroNexus Discord](https://discord.gg/P82Rt5xS6e) and include your game and mod versions.

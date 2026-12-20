@@ -100,3 +100,7 @@ static void Prefix(EnergyMixin __instance, ref float amount)
         amount *= 0.5f; // Seaglide gets extra savings
 }
 ```
+
+## Getting help
+
+Ask in [ZeroNexus Discord](https://discord.gg/P82Rt5xS6e) and include your game and mod versions.

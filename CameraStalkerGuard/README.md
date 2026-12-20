@@ -38,3 +38,7 @@ Patches the creature AI's shiny object targeting system (`CollectShiny.IsTargetV
 - Subnautica (Steam, current build as of Feb 2026)
 - BepInEx 5.4.x
 - Should not conflict with other mods unless they also patch `CollectShiny.IsTargetValid`
+
+## Getting help
+
+Ask in [ZeroNexus Discord](https://discord.gg/P82Rt5xS6e) and include your game and mod versions.
